@@ -2,9 +2,17 @@
 version = 1
 
 [[package]]
+name = "corelib_imports"
+version = "0.1.4"
+source = "git+https://github.com/keep-starknet-strange/garaga#83474664b365a7081836eca45edae547f85487e3"
+
+[[package]]
 name = "garaga"
-version = "0.18.1"
-source = "git+https://github.com/keep-starknet-strange/garaga#0e986ba5133c16a30ac86a7cd07c9551787d0e91"
+version = "2.0.0"
+source = "git+https://github.com/keep-starknet-strange/garaga#83474664b365a7081836eca45edae547f85487e3"
+dependencies = [
+ "corelib_imports",
+]
 
 [[package]]
 name = "pons_stark"
